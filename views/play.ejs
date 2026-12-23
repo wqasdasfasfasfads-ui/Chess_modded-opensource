@@ -1,0 +1,11 @@
+<%- include('partials/header', {title:'Play', page:'play'}) %>
+<div class=game><div>
+<div class=player><span class=av><img src="/pieces/bP.svg" alt=""></span><span id=opp>Opponent</span><span class=clock id=ct>10:00</span></div>
+<div id=bwrap><div id=bd></div><img id=fly src="/icons/dragon.svg" alt=""><div id=wait class=box hidden><h2>Waiting for a player…</h2><p id=waitTime>0 s</p><button id=cancel>Cancel</button></div><div id=over hidden><h2 id=overText></h2><button id=again>New Game</button></div></div>
+<div class=player><span class=av><img src="/pieces/wP.svg" alt=""></span><span>You</span><span class=clock id=cb>10:00</span></div></div>
+<aside><div class=tabs><button class=on data-t=t1>New Game</button><button data-t=t2>Moves</button></div>
+<div class=pane id=t1><select id=md><option value=bot>vs Bot</option><option value=local>2 players (same screen)</option><option value=online>Online (multiplayer)</option></select><button id=quick class=cta>⚡ Quick Match</button><button id=ng>New Game</button><button id=hint hidden>💡 Hint</button><div id=bots></div><div id=ol hidden style="margin-top:8px"><button id=cr>Create room</button><br><input type=text id=rc placeholder="room code" style="width:120px"> <button id=jn>Join</button></div><div style="margin-top:8px">Active mods: <span id=amods><span class=chip>none</span></span> <a href="/mods">Edit mods</a></div></div>
+<div class=pane id=t2 hidden><div id=lg></div></div>
+<div class=pane id=t3 hidden></div>
+<div class=bar><div id=msg></div><button id=mute title="Sound">🔊</button></div></aside></div>
+<%- include('partials/footer', {page:'play'}) %>

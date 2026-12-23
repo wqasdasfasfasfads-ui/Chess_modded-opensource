@@ -1,0 +1,1 @@
+{"name": "Dragon Mania", "photoEmoji": "🔥", "description": "Fire spreads and burns pieces; a dragon may swoop in", "setup": ["dragon"], "events": [{"every": 4, "do": "dragonStrike", "chance": 0.5}]}

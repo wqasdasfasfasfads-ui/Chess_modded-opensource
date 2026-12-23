@@ -1,0 +1,4 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title><%= title %> - ModChess</title><link rel="stylesheet" href="/css/style.css"></head><body>
+<nav><a class=brand href="/">♞ Mod<i>Chess</i></a>
+<% [['/play','play','♟ Play'],['/story','story','📖 Story'],['/mods','mods','🧩 Mods']].forEach(([u,id,label])=>{ %><a href="<%= u %>" class="<%= page===id?'on':'' %>"><%= label %></a><% }) %>
+<span id=st>👤 Profile</span></nav><main>

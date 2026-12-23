@@ -1,0 +1,13 @@
+<%- include('partials/header', {title:'Home', page:'home'}) %>
+<% const mini=(wall)=>{ let h='<div class=preview>'; for(let i=0;i<64;i++){ const r=Math.floor(i/8),x=i%8; let s=''; if(r<2||r>5) s='/pieces/'+(r<2?'b':'w')+(r===1||r===6?'P':'RNBQKBNR'[x])+'.svg'; else if(wall&&(r===2||r===5)&&x!==2&&x!==5) s='/icons/wall.svg'; h+='<i class='+((r+x)%2?'d':'l')+'>'+(s?'<img src="'+s+'" alt="">':'')+'</i>'; } return h+'</div>'; }; %>
+<div class=dash><h2>♟ Welcome to ModChess</h2>
+<div class=top><section><h3>Play</h3><div class=tcs><button data-tc=600 class=on>10 min</button><button data-tc=300>5 min</button><button data-tc=180>3 min</button></div>
+<a class=cta href="/play?quick=1">⚡ Quick Match</a>
+<a class=cta id=start href="/play">Start Game</a>
+<a class=cta href="/story">📖 Story Mode</a>
+<a class=row href="/play?mode=online">🌐 Play Online</a><a class=row href="/play?mode=local">🤝 Two Players</a><a class=row href="/play?coach=1&bot=1">🎓 Play with Coach</a><a class=row href="/mods">🧩 Mods</a></section>
+<section><%- mini(true) %><b>🏰 Super Mode</b><button class=row id=super>Play Kingdoms</button></section>
+<section><%- mini(false) %><b>🎓 Coach Olena</b><a class=row href="/play?coach=1&bot=2">Train</a></section></div>
+<section><h3>Bots</h3><div id=botlist></div></section>
+<section><h3>Game history</h3><table id=hist></table></section></div>
+<%- include('partials/footer', {page:'home'}) %>

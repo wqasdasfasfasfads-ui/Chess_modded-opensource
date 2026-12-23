@@ -1,0 +1,11 @@
+<%- include('partials/header', {title:'Mods', page:'mods'}) %>
+<h2>🧩 Mod Workshop</h2>
+<div id=shoplist class=cards></div>
+<div class=pub><h3>📤 Publish your mod</h3>
+<input type=text id=pn placeholder="Mod name"><input type=text id=pd placeholder="Description">
+<label class=btn style="margin:4px 0">🖼 Mod picture <input type=file id=pf accept="image/*" hidden></label> <span id=pfn style="color:#a0a0a0;font-size:12px"></span>
+<textarea id=pj rows=3 placeholder='Events (JSON, optional). Example: [{"every":3,"do":"randomFX"}] - actions: spawnFood, teleport, transform, spawnPiece, psycho, dragonStrike, shotgun, shake, swap, randomFX, wall, zebra'></textarea>
+<button id=pubb>Publish</button> <label class=btn>Import .modchess<input type=file id=fi accept=".modchess,.json" hidden></label>
+<div id=pm style="margin-top:6px;font-weight:700"></div></div>
+
+<%- include('partials/footer', {page:'mods'}) %>

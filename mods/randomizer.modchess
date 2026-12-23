@@ -1,0 +1,1 @@
+{"name": "Randomizer", "photoEmoji": "🎲", "description": "Anything can happen: shotgun, shield, quake, swap", "events": [{"every": 3, "do": "randomFX"}]}

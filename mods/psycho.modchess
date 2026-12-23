@@ -1,0 +1,1 @@
+{"name":"Psychopath","description":"A random piece kills a neighbor (not the king)","foodWalks":false,"events":[{"every":5,"do":"psycho","chance":0.7}]}

@@ -1,0 +1,1 @@
+{"name":"Food Party","description":"Food appears and walks around; eat it to grow","foodWalks":true,"events":[{"every":3,"do":"spawnFood","count":1,"emoji":["🍎","🍕","🍰","🍄","🍩"]}]}

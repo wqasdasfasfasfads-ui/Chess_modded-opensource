@@ -1,0 +1,1 @@
+{"name":"Alice in Wonderland","description":"Pieces transform, teleport and new ones appear","foodWalks":false,"events":[{"every":4,"do":"transform","into":["p","n","b","r","q"]},{"every":6,"do":"teleport"},{"every":9,"do":"spawnPiece","type":"p"}]}

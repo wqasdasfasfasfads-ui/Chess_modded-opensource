@@ -1,0 +1,1 @@
+{"name": "Items And Stuff", "photoEmoji": "📦", "description": "10×10 board: walls, zebras, bombs, medkits, portals", "setup": ["items"], "events": [{"every": 5, "do": "zebra", "chance": 0.3}]}
